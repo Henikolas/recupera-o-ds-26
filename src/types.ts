@@ -17,7 +17,3 @@ export interface Reserva {
 export type ExcursaoDados = Omit<Excursao, 'id'>;
 export type ReservaDados = Omit<Reserva, 'id'>;
 
-export interface Aviso {
-  tipo: 'sucesso' | 'erro';
-  texto: string;
-}
